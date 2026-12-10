@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Кулінарний блокнот: міні-каталог перевірених домашніх рецептів із часом приготування та покроковими інструкціями.">
+  <title>Кулінарний блокнот — Головна</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Кулінарний блокнот</a>
+      <nav aria-label="Основна навігація">
+        <ul class="nav-list">
+          <li><a href="index.html" aria-current="page">Головна</a></li>
+          <li><a href="recipes.html">Рецепти</a></li>
+          <li><a href="#summary">Порівняння</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Улюблені домашні страви</h1>
+      <p>Невелика добірка перевірених рецептів на кожен день: без зайвої води, зі зрозумілими пропорціями та точним часом приготування.</p>
+    </section>
+
+    <section aria-labelledby="catalog-title">
+      <h2 id="catalog-title">Каталог страв</h2>
+      <div class="cards-grid">
+        <article class="card">
+          <p class="badge">Перша страва</p>
+          <h3>М'ясна солянка</h3>
+          <p>Насичений густий суп із кількома видами м'яса, солоними огірками, маслинами та лимоном.</p>
+          <ul class="card-meta">
+            <li>Час: 60 хв</li>
+            <li>Порцій: 6</li>
+          </ul>
+          <a class="btn" href="recipes.html#solyanka">Рецепт солянки</a>
+        </article>
+
+        <article class="card">
+          <p class="badge">Гаряча закуска</p>
+          <h3>Курячий жульєн із грибами</h3>
+          <p>Ніжне куряче філе з печерицями у вершковому соусі, запечене під золотистою сирною скоринкою.</p>
+          <ul class="card-meta">
+            <li>Час: 40 хв</li>
+            <li>Порцій: 4</li>
+          </ul>
+          <a class="btn" href="recipes.html#julienne">Рецепт жульєну</a>
+        </article>
+
+        <article class="card">
+          <p class="badge">Салат</p>
+          <h3>Швидкий свіжий салат</h3>
+          <p>Легкий овочевий салат з огірками, томатами, зеленню та гірчично-лимонною заправкою за 10 хвилин.</p>
+          <ul class="card-meta">
+            <li>Час: 10 хв</li>
+            <li>Порцій: 2</li>
+          </ul>
+          <a class="btn" href="recipes.html#salad">Рецепт салату</a>
+        </article>
+
+        <article class="card">
+          <p class="badge">Основна страва</p>
+          <h3>Лосось у вершково-лимонному соусі</h3>
+          <p>Ніжне філе лосося з хрусткою скоринкою у легкому соусі з вершків, лимона та чебрецю.</p>
+          <ul class="card-meta">
+            <li>Час: 30 хв</li>
+            <li>Порцій: 2</li>
+          </ul>
+          <a class="btn" href="recipes.html#salmon">Рецепт лосося</a>
+        </article>
+
+        <article class="card">
+          <p class="badge">Основна страва</p>
+          <h3>Ризото з грибами та пармезаном</h3>
+          <p>Кремовий італійський рис арборіо, повільно томлений у бульйоні з грибами та витриманим сиром.</p>
+          <ul class="card-meta">
+            <li>Час: 35 хв</li>
+            <li>Порцій: 3</li>
+          </ul>
+          <a class="btn" href="recipes.html#risotto">Рецепт ризото</a>
+        </article>
+
+        <article class="card">
+          <p class="badge">Десерт</p>
+          <h3>Ванільна пана-кота з ягодами</h3>
+          <p>Класичний італійський вершковий десерт із тонким ароматом ванілі та кисло-солодким ягідним соусом.</p>
+          <ul class="card-meta">
+            <li>Час: 25 хв</li>
+            <li>Порцій: 4</li>
+          </ul>
+          <a class="btn" href="recipes.html#pannacotta">Рецепт пана-коти</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="summary" class="summary-section" aria-labelledby="summary-title">
+      <h2 id="summary-title">Порівняльна таблиця страв</h2>
+      <div class="table-wrap">
+        <table>
+          <caption>Основні характеристики страв із каталогу</caption>
+          <thead>
+            <tr>
+              <th scope="col">Назва страви</th>
+              <th scope="col">Категорія</th>
+              <th scope="col">Час приготування</th>
+              <th scope="col">Складність</th>
+              <th scope="col">Порцій</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">М'ясна солянка</th>
+              <td>Перша страва</td>
+              <td>60 хв</td>
+              <td>Середня</td>
+              <td>6</td>
+            </tr>
+            <tr>
+              <th scope="row">Курячий жульєн із грибами</th>
+              <td>Гаряча закуска</td>
+              <td>40 хв</td>
+              <td>Середня</td>
+              <td>4</td>
+            </tr>
+            <tr>
+              <th scope="row">Швидкий свіжий салат</th>
+              <td>Салат</td>
+              <td>10 хв</td>
+              <td>Легка</td>
+              <td>2</td>
+            </tr>
+            <tr>
+              <th scope="row">Лосось у вершково-лимонному соусі</th>
+              <td>Основна страва</td>
+              <td>30 хв</td>
+              <td>Легка</td>
+              <td>2</td>
+            </tr>
+            <tr>
+              <th scope="row">Ризото з грибами та пармезаном</th>
+              <td>Основна страва</td>
+              <td>35 хв</td>
+              <td>Середня</td>
+              <td>3</td>
+            </tr>
+            <tr>
+              <th scope="row">Ванільна пана-кота з ягодами</th>
+              <td>Десерт</td>
+              <td>25 хв (+ охолодження)</td>
+              <td>Легка</td>
+              <td>4</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Кулінарний блокнот. Лабораторна робота №5.</p>
+    </div>
+  </footer>
+</body>
+</html>
